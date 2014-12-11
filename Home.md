@@ -13,6 +13,8 @@
 Refer to install page [Install](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/Install)
 
 
+Inline `code` has `back-ticks around` it.
+
 ```
 should be written will vary from renderer to renderer. 
 Markdown Here supports highlighting for dozens of languages (and not-really-languages, 
