@@ -13,5 +13,6 @@
 Refer to install page [Install](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/Install)
 
 
-```es should be written will vary from renderer to renderer. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers); to see the complete list, and how to write the 
+```
+should be written will vary from renderer to renderer. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers); to see the complete list, and how to write the 
 ```
