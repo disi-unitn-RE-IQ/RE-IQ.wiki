@@ -1,4 +1,4 @@
 # Welcome to the RE-IQ wiki!
 
 
-![c](https://www.dropbox.com/s/xhk06zhsu2mpu4s/finalFlashCrash%20package%20entities.jpg?dl=0)
+![Meta](https://github.com/disi-unitn-RE-IQ/pics/blob/master/meta.jpg)
