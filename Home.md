@@ -1,22 +1,14 @@
 # Welcome to the RE-IQ wiki!
 
+## RE-IQ Framework
 
-![Meta](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/meta.jpg)
-
-
-![Sample](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/new%20Flash%20Crash.jpg)
-
-[http://www.dlvsystem.com/html/DLV_User_Manual.html](Datalog)
+* [Overview of the RE- IQ framework](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/Overview-of-the-framework)
+* [Limitations in current version](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/Limitations-in-current-version)
 
 
 
-Refer to install page [Install](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/Install)
+How to use RE-IQ Framework
 
+* [How to construct the IQ-RE framework](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/How-to-construct-the-framework)
+* [How to use the IQ RE Framework](https://github.com/disi-unitn-RE-IQ/RE-IQ/wiki/How-to-use-the-IQ--RE-Framework)
 
-Inline `code` has `back-ticks around` it.
-
-```
-should be written will vary from renderer to renderer. 
-Markdown Here supports highlighting for dozens of languages (and not-really-languages, 
-like diffs and HTTP headers); to see the complete list, and how to write the 
-```
