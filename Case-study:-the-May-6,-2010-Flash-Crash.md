@@ -2,9 +2,9 @@ The May 6, 2010 Flash Crash also known as The Flash Crash was a US stock market 
 
 ## The Flash Crash: chronology of events
 
-The following sequence of events is based on both the joint report of CFTC and SEC regarding the market events of May 6, 2010   [[Preliminary Findings Regarding the Market Events of May 6, 2010](http://www.sec.gov/sec-cftc-prelimreport.pdf), [Findings regarding the market events of May 6, 2010](http://www.sec.gov/news/studies/2010/marketevents-report.pdf)]
+The following sequence of events is based on both the joint report of CFTC and SEC regarding the market events of May 6, 2010   [[Preliminary Findings Regarding the Market Events of May 6, 2010](http://www.sec.gov/sec-cftc-prelimreport.pdf), [Findings regarding the market events of May 6, 2010](http://www.sec.gov/news/studies/2010/marketevents-report.pdf), [Nanex](www.nanex.net/FlashCrashFinal/FlashCrashSummary.html)]
 
- \cite{trading2010preliminary,securities2010findings} and Nanex\footnote{Nanex is a firm that offers streaming data on all market transactions and distributes the data in real time to clients and allows them to do analysis and visualization in real time} Flash Crash summary report \cite{NanexAnalysis}.
+, Nanex \ footnote{Nanex is a firm that offers streaming data on all market transactions and distributes the data in real time to clients and allows them to do analysis and visualization in real time} Flash Crash summary report \cite{NanexAnalysis}.
 
 \begin{itemize}
 
