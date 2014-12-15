@@ -1,12 +1,12 @@
 
-Our framework is based on in [i*](ftp://learning.cs.toronto.edu/public_html/dist/eric/DKBS-TR-94-6.pdf)/ [secure Tropos](http://download.springer.com/static/pdf/866/art%253A10.1023%252FB%253AAGNT.0000018806.20944.ef.pdf?auth66=1418634200_6bc256d74ce3538e5217c161c2fce8b1&ext=.pdf) and extends it with the required concepts for modeling and reasoning about IQ requirements.A partial goal model of the flash crash scenario represented in \textit{i*}/ secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
+Our framework is based on in [i*](ftp://learning.cs.toronto.edu/public_html/dist/eric/DKBS-TR-94-6.pdf)/ [secure Tropos](http://download.springer.com/static/pdf/866/art%253A10.1023%252FB%253AAGNT.0000018806.20944.ef.pdf?auth66=1418634200_6bc256d74ce3538e5217c161c2fce8b1&ext=.pdf) and extends it with the required concepts for modeling and reasoning about IQ requirements.A partial goal model of the flash crash scenario represented in _i*_/ secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
 
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/secureTropos.png)
 
 Figure 1 
 
-**An actor** covers two concepts a **role** and an **agent**, where a role (Stock Market) is an abstract characterization of the behavior of an actor, and an agent (CME) is an actor within a concrete manifestations. Moreover, an agent can _plays _ a role or more (_CME plays a Stock Market_).
+**An actor** covers two concepts a **role** and an **agent**, where a role (Stock Market) is an abstract characterization of the behavior of an actor, and an agent (CME) is an actor within a concrete manifestations. Moreover, an agent can _plays_ a role or more (_CME plays a Stock Market_).
 
 
 **Actors** can have a set of goals, it intends to achieve (_G1: Make profit by facilitate security trading_). When goals are too coarse to be achieved, they can be refined through AND/ OR-decompositions of a root goal into finer sub-goals (\texttt{G1:} is AND-decomposed into \texttt{G1.1:} and \texttt{G1.2:}), where an AND-decomposition means that in order to achieve the root goal, all of its sub-goals must be achieved, while for an OR, achieving only one of its sub-goals is enough. Moreover, softgoals (\texttt{SG1.1}) are used to represent non-functional requirements, and they do not have clear-cut criteria for achievement. 
