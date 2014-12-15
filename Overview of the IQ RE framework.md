@@ -29,15 +29,29 @@ Figure 2
 
 Finally, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
 
-For example, _IQC: coordinate markets CB activities_ can be represented as following:
+For example, 
 
+_IQC: any market trades CME securities should coordinate its CB activities with CME_ can be represented as following:
 
 `used_for(NYSE_CB_info, CB):-  read(T, CB, A, NYSE_CB_info)`
 
 `partOf(CME_CB_info, NYSE_CB_info) :- used_for(NYSE_CB_info, CB), relatedToPurpose(CB, CME_CB_info)`
 
+_IQC: information value should be within a min/max value_
 
+`believable(A, I)  :- reader(_, _, A, I), reader(believabilityCheck, P, A, I)`
 
+_IQC: the integrity of the provided information should be preserved against corruption or lost_
+
+`value_complete(A, I)  :-  reader(T,P,A,I), producer(B, I), provideChain(integrity_preserving, T, B, A, I)`
+
+_IQC: information should be accepted only if it was produced by trusted entities_
+
+`trustworthinessOfProduce (A, I):-  reader(_, _, A, I), producer(B, I), provideChain(_, _,B, A, I), trust(trust, A, B, produce, I)`
+
+_IQC: information should be accepted only if it was transfered through trusted entities_
+
+`trustworthinessOfProvidence(A, I) :- reader(_, _, A, I), producer(B, I), provideChain(_,T,B,A,I), trustChain(trust, B, A, provide, I)`
 
 
 ## Implementation prototype 
