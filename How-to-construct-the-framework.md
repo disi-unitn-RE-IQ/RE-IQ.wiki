@@ -29,4 +29,21 @@ In the resulting Eclipse framework,
 ![Figure 4](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual4.PNG)
 
 
+3- Press the (new Design Diagram) and your modeling framework will open, where you can draw the requirements diagrams;
+
+![Figure 5](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual5.PNG)
+
+
+
+![Figure 6](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual6.PNG)
+
+
+4- Open Acceleo perspective (Figure 7) then Run configuration  (Figure 8) – add Acceleo new configuration and fill it as in figure 9, and then press run;
+
+![Figure 7](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual7.PNG)
+
+![Figure 8](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual8.PNG)
+
+
+
 
