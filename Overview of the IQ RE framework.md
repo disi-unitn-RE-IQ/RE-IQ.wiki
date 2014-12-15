@@ -16,7 +16,9 @@ A **task** is an executable process that represents a detailed way of doing some
 
 We proposed several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: high quality [CB information]_. 
 
-Furthermore, an IQ softgoal can be refined into more specific sub softgoals, if the joint satisfaction of these softgoals is considered equivalent to satisfying the refined softgoal. Usually, softgoals refinement into more specific sub softgoals can be done based on some related taxonomy.  Thus, we introduce _And-decomposition_ relation between an IQ softgoal and its sub IQ softgoals instead of _contribution links_ that is usually used for softgoals. Moreover, we rely on the _approximation relation_ through which a softgoal can be satisfied by a Quality Constraint (QC), i.e., a QC can provide clear-cut criteria for the satisfaction of a softgoal. Figure 2 shows how top-level softgoal can be refined into sub IQ softgoals (the refinement is based on IQ model). However, not all of the IQ subgoals  are used to analyze the top-level IQ softgoal, but they are specialized based on the actual purpose of information use (in Figure 2 only softgoals marked with OK are used to analyze the top-level IQ softgoal.
+Furthermore, an IQ softgoal can be refined into more specific sub softgoals, if the joint satisfaction of these softgoals is considered equivalent to satisfying the refined softgoal. Usually, softgoals refinement into more specific sub softgoals can be done based on some related taxonomy.  Thus, we introduce _And-decomposition_ relation between an IQ softgoal and its sub IQ softgoals instead of _contribution links_ that is usually used for softgoals. Moreover, we rely on the _approximation relation_ through which a softgoal can be satisfied by a Quality Constraint (QC), i.e., a QC can provide clear-cut criteria for the satisfaction of a softgoal. 
+
+Figure 2 shows how top-level softgoal can be refined into sub IQ softgoals (the refinement is based on IQ model). However, not all of the IQ subgoals  are used to analyze the top-level IQ softgoal, but they are specialized based on the actual purpose of information use (in Figure 2 only softgoals marked with OK are used to analyze the top-level IQ softgoal.
 
 different leaf IQ softgoals can be approximated into the appropriate Information QC.
 
@@ -26,7 +28,14 @@ different leaf IQ softgoals can be approximated into the appropriate Information
 Figure 2
 
 Finally, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
-For example, 
+
+For example, _IQC: coordinate markets CB activities_ can be represented as following:
+
+
+`used_for(NYSE_CB_info, CB):-  read(T, CB, A, NYSE_CB_info)`
+
+`partOf(CME_CB_info, NYSE_CB_info) :- used_for(NYSE_CB_info, CB), relatedToPurpose(CB, CME_CB_info)`
+
 
 
 
