@@ -14,8 +14,24 @@ An actor can have a set of **goals**, it intends to achieve (_G1: Make profit by
 A **task** is an executable process that represents a detailed way of doing something (_T2.1: Collect trading information_), and it can be _AND/ OR-decomposed_ into finer sub-tasks. Moreover, tasks can be used as a _means-end_ to achieve goals (_T2.1: is a means-end to achieve G2.1:_). **Resources** are used to represent both physical and informational entities that are _needed/ produced for/by_ the satisfaction of a task (_T2.1: produces I2.1: and T2.2: needs I3.1:_). Actors may _depend_ on one another for resource to be provided (_Stock trader depend on Stock investor for I3.1:_), and they may delegate goals to one another. Finally, _trust_ is used to capture the expectation of one actor about the behavior of another concerning the subject of trust.
 
 
+We proposed several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: high quality [CB information]_. 
+
+Furthermore, an IQ softgoal can be refined into more specific sub softgoals, if the joint satisfaction of these softgoals is considered equivalent to satisfying the refined softgoal. Usually, softgoals refinement into more specific sub softgoals can be done based on some related taxonomy.  Thus, we introduce _And-decomposition_ relation between an IQ softgoal and its sub IQ softgoals instead of _contribution links_ that is usually used for softgoals. Moreover, we rely on the _approximation relation_ through which a softgoal can be satisfied by a Quality Constraint (QC), i.e., a QC can provide clear-cut criteria for the satisfaction of a softgoal. Figure 2 shows how top-level softgoal can be refined into sub IQ softgoals (the refinement is based on IQ model). However, not all of the IQ subgoals  are used to analyze the top-level IQ softgoal, but they are specialized based on the actual purpose of information use (in Figure 2 only softgoals marked with OK are used to analyze the top-level IQ softgoal.
+
+different leaf IQ softgoals can be approximated into the appropriate Information QC.
 
 
+![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/softgoals.png)
+
+Figure 2
+
+Finally, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
+For example, 
+
+
+
+
+## Implementation prototype 
 
 The Framework prototype consist of 3 main parts: 
 
