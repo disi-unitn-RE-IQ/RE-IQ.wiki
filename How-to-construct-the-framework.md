@@ -45,5 +45,6 @@ In the resulting Eclipse framework,
 ![Figure 8](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual8.PNG)
 
 
+5- Run DlvProject that will verify the requirements model you created, you can run it as Java Application (Figure 9);
 
-
+![Figure 9](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/Capture%2010.PNG)
