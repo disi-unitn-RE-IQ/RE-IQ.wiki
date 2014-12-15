@@ -4,6 +4,7 @@ The Eclipse Framework requires
 2. Acceleo project (Model-to-Text Transformation) that enables for transforming the requirements models into formal Datalog language.
 
 Constructing your framework:
+
 1. Open Eclipse framework;
 2. Import it.unitn.iqre.zip (File-> Import -> Existing Projects into Workplace);
 
