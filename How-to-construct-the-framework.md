@@ -19,3 +19,14 @@ In the resulting Eclipse framework,
 1. Open Sirius perspective (Windows-> Open Perspective-> Other);
 
 ![Figure 3](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual3.PNG)
+
+2.	Import the following projects (File-> Import -> Existing Projects into Workplace) 
+* it.unitn.iqre.model.zip;
+* it.unitn.iqre.design.zip;
+* it.unitn.iqre.DLVSolver.zip;
+* it.unitn.iqre.predicatesgenerator.zip.
+
+![Figure 4](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual4.PNG)
+
+
+
