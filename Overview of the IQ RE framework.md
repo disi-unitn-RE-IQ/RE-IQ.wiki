@@ -6,6 +6,9 @@ Our framework is based on in [i*](ftp://learning.cs.toronto.edu/public_html/dist
 
 Figure 1 
 
+**An actor** covers two concepts a **role** and an **agent**, where a **role **(Stock Market) is an abstract characterization of the behavior of an **actor**, and an **agent**(CME) is an **actor** within a concrete manifestations. Moreover, an **agent** can _plays _ a **role** or more (_CME plays a Stock Market_).
+
+
 **Actors** can have a set of goals, it intends to achieve (_G1: Make profit by facilitate security trading_). When goals are too coarse to be achieved, they can be refined through AND/ OR-decompositions of a root goal into finer sub-goals (\texttt{G1:} is AND-decomposed into \texttt{G1.1:} and \texttt{G1.2:}), where an AND-decomposition means that in order to achieve the root goal, all of its sub-goals must be achieved, while for an OR, achieving only one of its sub-goals is enough. Moreover, softgoals (\texttt{SG1.1}) are used to represent non-functional requirements, and they do not have clear-cut criteria for achievement. 
 A task is an executable process that represents a detailed way of doing something (\texttt{T2.1: Collect trading information}), and it can be AND/ OR-decomposed into finer sub-tasks. 
 Moreover, tasks can be used as a means-end to achieve goals (\texttt{T2.1:} is a means-end to achieve \texttt{ G2.1:}). Resources are used to represent both physical and informational entities that are needed/ produced for/by the satisfaction of a task (\texttt{T2.1:} \texttt{produces} \texttt{I2.1:} and (\texttt{T2.2:} \texttt{needs} \texttt{I3.1:}). Actors may depend on one another for resource to be provided (\texttt{Stock trader} depend on \texttt{Stock investor} for \texttt{I3.1:}), and they may delegate goals to one another. Finally, trust is used to capture the expectation of one actor about the behavior of another concerning the subject of trust.
