@@ -25,6 +25,9 @@ In the resulting Eclipse framework,
 
 ![Figure 3](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual3.PNG)
 
+Figure 3
+
+
 2-	Import the following projects (File-> Import -> Existing Projects into Workplace) 
 - it.unitn.iqre.model.zip;
 - it.unitn.iqre.design.zip;
@@ -33,23 +36,30 @@ In the resulting Eclipse framework,
 
 ![Figure 4](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual4.PNG)
 
+Figure 4
 
 3- Press the (new Design Diagram) and your modeling framework will open, where you can draw the requirements diagrams;
 
 ![Figure 5](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual5.PNG)
 
-
+Figure 5
 
 ![Figure 6](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual6.PNG)
 
+Figure 6
 
 4- Open Acceleo perspective (Figure 7) then Run configuration  (Figure 8) – add Acceleo new configuration and fill it as in figure 9, and then press run;
 
 ![Figure 7](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual7.PNG)
 
+Figure 7
+
 ![Figure 8](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual8.PNG)
 
+Figure 8
 
 5- Run DlvProject that will verify the requirements model you created, you can run it as Java Application (Figure 9);
 
 ![Figure 9](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/Capture%2010.PNG)
+
+Figure 9
