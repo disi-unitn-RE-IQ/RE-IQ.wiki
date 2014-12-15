@@ -10,7 +10,7 @@ Constructing your framework:
 2- Import it.unitn.iqre.zip (File-> Import -> Existing Projects into Workplace);
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual1.PNG)
-
+Figure 1
 3- Run configuration; 
 
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual2.PNG)
