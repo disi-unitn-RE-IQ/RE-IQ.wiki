@@ -6,7 +6,7 @@ Our framework is based on in [i*](ftp://learning.cs.toronto.edu/public_html/dist
 
 Figure 1 
 
-**An actor** covers two concepts a **role** and an **agent**, where a **role **(Stock Market) is an abstract characterization of the behavior of an **actor**, and an **agent**(CME) is an **actor** within a concrete manifestations. Moreover, an **agent** can _plays _ a **role** or more (_CME plays a Stock Market_).
+**An actor** covers two concepts a **role** and an **agent**, where a role (Stock Market) is an abstract characterization of the behavior of an actor, and an agent (CME) is an actor within a concrete manifestations. Moreover, an agent can _plays _ a role or more (_CME plays a Stock Market_).
 
 
 **Actors** can have a set of goals, it intends to achieve (_G1: Make profit by facilitate security trading_). When goals are too coarse to be achieved, they can be refined through AND/ OR-decompositions of a root goal into finer sub-goals (\texttt{G1:} is AND-decomposed into \texttt{G1.1:} and \texttt{G1.2:}), where an AND-decomposition means that in order to achieve the root goal, all of its sub-goals must be achieved, while for an OR, achieving only one of its sub-goals is enough. Moreover, softgoals (\texttt{SG1.1}) are used to represent non-functional requirements, and they do not have clear-cut criteria for achievement. 
