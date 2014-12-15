@@ -5,12 +5,12 @@ The Eclipse Framework requires
 
 Constructing your framework:
 
-1. Open Eclipse framework;
-2. Import it.unitn.iqre.zip (File-> Import -> Existing Projects into Workplace);
+1- Open Eclipse framework;
+2- Import it.unitn.iqre.zip (File-> Import -> Existing Projects into Workplace);
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual1.PNG)
 
-3. Run configuration; 
+3- Run configuration; 
 
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual2.PNG)
 
