@@ -8,16 +8,14 @@ The following sequence of events is based on both the joint report of CFTC and S
 
 * On May 6, U.S. stock markets opened and trended down for most of the day on worries about the European debt crisis (Greece).
 
-* By 2:30 p.m., the selling pressure had pushed the DJIA down about 2.5\% of its value.
+* By 2:30 p.m., the selling pressure had pushed the DJIA down about 2.5 % of its value.
 
-* At 2:32 p.m., a large fundamental trader initiated a sell program to sell a total of 75,000 E-Mini contracts (valued at approximately \.1 billion).  The sell was initially absorbed by HFTs and fundamental buyers. Usually, such big sell order may take more than 5 hours to execute. However, on May 6, it was executed extremely fast in only 20 minutes. 
+* At 2:32 p.m., a large fundamental trader initiated a sell program to sell a total of 75,000 E-Mini contracts (valued at approximately 4.1 billion).  The sell was initially absorbed by HFTs and fundamental buyers. Usually, such big sell order may take more than 5 hours to execute. However, on May 6, it was executed extremely fast in only 20 minutes. 
 
-* Between 2:41 p.m. and 2:44 p.m., HFTs and other traders drove the price of the E-Mini down by more than 5\%.
+* Between 2:41 p.m. and 2:44 p.m., HFTs and other traders drove the price of the E-Mini down by more than 5 %.
 
-* At 2:45:28 p.m., trading on the E-Mini was paused for five seconds when the Chicago Mercantile Exchange (CME), CME Circuit Breakers (CB)\footnote{CB is a technique that is used by markets to halt or slow trading  in order to prevent potential market failure \cite{GomberFragmented}} was triggered in order to prevent a cascade of further price declines. Yet NYSE did not halt trading \cite{subrahmanyam2013algorithmic}.
+* At 2:45:28 p.m., trading on the E-Mini was paused for five seconds when the Chicago Mercantile Exchange (CME), CME Circuit Breakers (CB) was triggered in order to prevent a cascade of further price declines, but NYSE did not trigger its CB, where (CB) is a technique  used by markets to halt or slow trading  in order to prevent potential market failure. 
 
 * At 2:45:33 p.m., prices stabilized when trading resumed, and the E-Mini began to recover. 
 
-
-In summary, between 2:40 p.m. and 3:00 p.m., approximately 2 billion shares were traded with a total volume exceeding \$56 billion. Over 98\% of all shares were executed at prices within 10\% of their 2:40 p.m. value. 
-
+In summary, between 2:40 p.m. and 3:00 p.m., approximately 2 billion shares were traded with a total volume exceeding $56 billion. Over 98 % of all shares were executed at prices within 10 % of their 2:40 p.m. value. 
