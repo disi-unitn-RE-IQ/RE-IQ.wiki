@@ -17,6 +17,8 @@ Figure 1
 
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual2.PNG)
 
+Figure 2
+
 In the resulting Eclipse framework,
  
 1- Open Sirius perspective (Windows-> Open Perspective-> Other);
