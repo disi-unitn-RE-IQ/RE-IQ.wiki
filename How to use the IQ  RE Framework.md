@@ -5,8 +5,12 @@ You can draw your requirements diagrams (Figure 1), run Acceleo to transform the
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual9.PNG)
 
+Figure 1
 
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual10.PNG)
 
+Figure 2
 
 ![Figure 3](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual11.PNG)
+
+Figure 3
