@@ -1,5 +1,5 @@
 
-Our framework is based on an extended version of secure Tropos [1] and extends it with the required concepts for modeling and reasoning about IQ requirements.A partial goal model of the flash crash scenario represented in extended secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
+Our framework is based on an extended version of secure Tropos [1] and extends it with the required concepts for modeling and reasoning about IQ requirements. A partial goal model of the flash crash scenario represented in extended secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
 
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
@@ -13,8 +13,7 @@ Figure 1
 
 
 
-**Information** is used to represent any informational entities that a goal may (P)roduce, (R)eads, and (S)end entities (_G3.1.1: (P)roduce and (S)end \texttt{I1} _).  An actor may own information, which gives it a full control concerning the usage of information it owns (_stock investor_) (O)wn (_I1_). Actors may depend on one another for information to be provided, where information provision has a time attributes to describe the provision time, and they may trust/ distrust one another for the provided information (_investor_)} depend on (_trader_) for (_I2.1_), and trust it for its provision. Finally, actors may delegate goals to one another, and trust/ distrust one another for the achievement of the delegated goals.
-
+**Information** is used to represent any informational entities that a goal may (P)roduce, (R)eads, and (S)end entities (_G3.1.1: (P)roduce and (S)end I1} _).  An actor may own information, which gives it a full control concerning the usage of information it owns (_stock investor_) (O)wn (_I1_). Actors may depend on one another for information to be provided, where information provision has a time attributes to describe the provision time, and they may trust/ distrust one another for the provided information (_investor_)} depend on (_trader_) for (_I2.1_), and trust it for its provision. Finally, actors may delegate goals to one another, and trust/ distrust one another for the achievement of the delegated goals.
 
 
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/exexTropos.png)
