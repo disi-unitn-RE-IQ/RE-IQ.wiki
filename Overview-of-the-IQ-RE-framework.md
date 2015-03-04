@@ -20,24 +20,24 @@ Figure 1
 
 Figure 2 
 
+We refine the modeling language of our previous framework (shown in Figure 2) by proposing 4 types of permissions concerning the 4 types of information usage that our framework supports (e.g., (P)roduce, (R)ead, (M)odify and (S)end). Moreover, we extend the language to model permission delegation among actors, and to model trust/ distrust concerning the delegated permissions. While we rely on _Integrity Preserving (IP) provision_ that preserve the integrity of the provided information against corruption or lost to guarantee the completeness of provided/ transferred information.  Moreover, we extend (_read_) and (_produce_) concepts to accommodate a _believability check _ for read/produced information respectively, i.e., produced/read information is believable from the perspective of its producer/ reader, if the produce/ read operation apply a believability check.
 
 
 
+At the other hand, we propose several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: coordinate CB activities among markets_. 
 
-We proposed several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: high quality [CB information]_. 
 
-Furthermore, an IQ softgoal can be refined into more specific sub softgoals, if the joint satisfaction of these softgoals is considered equivalent to satisfying the refined softgoal. Usually, softgoals refinement into more specific sub softgoals can be done based on some related taxonomy.  Thus, we introduce _And-decomposition_ relation between an IQ softgoal and its sub IQ softgoals instead of _contribution links_ that is usually used for softgoals. Moreover, we rely on the _approximation relation_ through which a softgoal can be satisfied by a Quality Constraint (QC), i.e., a QC can provide clear-cut criteria for the satisfaction of a softgoal. 
+IQ softgoal can be refined into more specific sub softgoals, if the joint satisfaction of these softgoals is considered equivalent to satisfying the refined softgoal. Usually, softgoals refinement into more specific sub softgoals can be done based on some related taxonomy.  Thus, we introduce _And-decomposition_ relation between an IQ softgoal and its sub IQ softgoals instead of _contribution links_ that is usually used for softgoals. Moreover, we rely on the _approximation relation_ through which a softgoal can be satisfied by a Quality Constraint (QC), i.e., a QC can provide clear-cut criteria for the satisfaction of a softgoal. 
 
-Figure 3 shows how top-level softgoal can be refined into sub IQ softgoals (the refinement is based on IQ model). However, not all of the IQ subgoals  are used to analyze the top-level IQ softgoal, but they are specialized based on the actual purpose of information use (in Figure 2 only softgoals marked with OK are used to analyze the top-level IQ softgoal.
+Figure 3 shows how top-level softgoal can be refined into sub IQ softgoals (the refinement is based on IQ model). However, not all of the IQ subgoals are used to analyze the top-level IQ softgoal, but they are specialized based on the actual purpose of information use (in Figure 3 only softgoals marked with OK are used to analyze the top-level IQ softgoal). Finally, different leaf IQ softgoals can be approximated into their appropriate Information QC.
 
-different leaf IQ softgoals can be approximated into the appropriate Information QC.
 
 
 ![Figure 3](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/softgoals.png)
 
 Figure 3
 
-Finally, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
+Here, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
 
 For example, 
 
