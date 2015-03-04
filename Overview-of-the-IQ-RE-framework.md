@@ -1,5 +1,5 @@
 
-Our framework is based on an extended version of secure Tropos [1] and extends it with the required concepts for modeling and reasoning about IQ requirements.A partial goal model of the flash crash scenario represented in _i*_/ secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
+Our framework is based on an extended version of secure Tropos [1] and extends it with the required concepts for modeling and reasoning about IQ requirements.A partial goal model of the flash crash scenario represented in extended secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
 
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
@@ -7,17 +7,19 @@ Our framework is based on an extended version of secure Tropos [1] and extends i
 Figure 1 
 
 
+
+
+**An actor** covers two concepts a **role** and an **agent**, where a role (Stock Market) is an abstract characterization of the behavior of an actor, and an agent (CME) is an actor within a concrete manifestations. Moreover, an agent can _plays_ a role or more (_CME play a Stock Market_). An actor can have a set of **goals**, it intends to achieve (_G1: Make profit by facilitate security trading_). When goals are too coarse to be achieved, they can be refined through _AND/ OR-decompositions_ of a root goal into finer sub-goals (_G1: is AND-decomposed into G1.1: and G1.2:_), where an _AND-decomposition_ means that in order to achieve the root goal, all of its sub-goals must be achieved, while for an OR, achieving only one of its sub-goals is enough. Moreover, **softgoals** (_SG1.1_) are used to represent non-functional requirements, and they do not have clear-cut criteria for achievement. 
+
+
+
+**Information** is used to represent any informational entities that a goal may (P)roduce, (R)eads, and (S)end entities (_G3.1.1: (P)roduce and (S)end \texttt{I1} _).  An actor may own information, which gives it a full control concerning the usage of information it owns (_stock investor_) (O)wn (_I1_). Actors may depend on one another for information to be provided, where information provision has a time attributes to describe the provision time, and they may trust/ distrust one another for the provided information (_investor_)} depend on (_trader_) for (_I2.1_), and trust it for its provision. Finally, actors may delegate goals to one another, and trust/ distrust one another for the achievement of the delegated goals.
+
+
+
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/exexTropos.png)
 
 Figure 2 
-
-
-**An actor** covers two concepts a **role** and an **agent**, where a role (Stock Market) is an abstract characterization of the behavior of an actor, and an agent (CME) is an actor within a concrete manifestations. Moreover, an agent can _plays_ a role or more (_CME plays a Stock Market_).
-
-
-An actor can have a set of **goals**, it intends to achieve (_G1: Make profit by facilitate security trading_). When goals are too coarse to be achieved, they can be refined through _AND/ OR-decompositions_ of a root goal into finer sub-goals (_G1: is AND-decomposed into G1.1: and G1.2:_), where an _AND-decomposition_ means that in order to achieve the root goal, all of its sub-goals must be achieved, while for an OR, achieving only one of its sub-goals is enough. Moreover, **softgoals** (_SG1.1_) are used to represent non-functional requirements, and they do not have clear-cut criteria for achievement. 
-
-A **task** is an executable process that represents a detailed way of doing something (_T2.1: Collect trading information_), and it can be _AND/ OR-decomposed_ into finer sub-tasks. Moreover, tasks can be used as a _means-end_ to achieve goals (_T2.1: is a means-end to achieve G2.1:_). **Resources** are used to represent both physical and informational entities that are _needed/ produced for/by_ the satisfaction of a task (_T2.1: produces I2.1: and T2.2: needs I3.1:_). Actors may _depend_ on one another for resource to be provided (_Stock trader depend on Stock investor for I3.1:_), and they may delegate goals to one another. Finally, _trust_ is used to capture the expectation of one actor about the behavior of another concerning the subject of trust.
 
 
 We proposed several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: high quality [CB information]_. 
