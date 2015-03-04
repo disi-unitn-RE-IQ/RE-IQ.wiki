@@ -13,12 +13,15 @@ Figure 1
 
 
 
-**Information** is used to represent any informational entities that a goal may (P)roduce, (R)eads, and (S)end entities (_G3.1.1: (P)roduce and (S)end I1_).  An actor may own information, which gives it a full control concerning the usage of information it owns (_stock investor_) (O)wn (_I1_). Actors may depend on one another for information to be provided, where information provision has a time attributes to describe the provision time, and they may trust/ distrust one another for the provided information (_investor_)} depend on (_trader_) for (_I2.1_), and trust it for its provision. Finally, actors may delegate goals to one another, and trust/ distrust one another for the achievement of the delegated goals.
+**Information** is used to represent any informational entities that a goal may (P)roduce, (R)eads, and (S)end entities (_G3.1.1: (P)roduce and (S)end I1_).  An actor may own information, which gives it a full control concerning the usage of information it owns (_stock investor_) (O)wn (_I1_). Actors may depend on one another for information to be provided, where information provision has a time attributes to describe the provision time, and they may trust/ distrust one another for the provided information (_investor_) depend on (_trader_) for (_I2.1_), and trust it for its provision. Finally, actors may delegate goals to one another, and trust/ distrust one another for the achievement of the delegated goals.
 
 
 ![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/exexTropos.png)
 
 Figure 2 
+
+
+
 
 
 We proposed several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: high quality [CB information]_. 
