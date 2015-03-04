@@ -6,6 +6,12 @@ Our framework is based on in [i*](ftp://learning.cs.toronto.edu/public_html/dist
 
 Figure 1 
 
+
+![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/exexTropos.png)
+
+Figure 2 
+
+
 **An actor** covers two concepts a **role** and an **agent**, where a role (Stock Market) is an abstract characterization of the behavior of an actor, and an agent (CME) is an actor within a concrete manifestations. Moreover, an agent can _plays_ a role or more (_CME plays a Stock Market_).
 
 
