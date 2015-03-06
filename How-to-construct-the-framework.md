@@ -28,11 +28,8 @@ In the resulting Eclipse framework,
 Figure 3
 
 
-2-	Import the following projects (File-> Import -> Existing Projects into Workplace) 
-- it.unitn.iqre.model.zip;
-- it.unitn.iqre.design.zip;
-- it.unitn.iqre.DLVSolver.zip;
-- it.unitn.iqre.predicatesgenerator.zip.
+2-	Import com.unitn.it.iqtool.runtime.zip project (File-> Import -> Existing Projects into Workplace) 
+
 
 ![Figure 4](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual4.PNG)
 
