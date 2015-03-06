@@ -15,7 +15,7 @@ Figure 1
 
 3- Run configuration; 
 
-![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual2.PNG)
+![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/update%20diagrames/Cap%201.PNG)
 
 Figure 2
 
