@@ -7,7 +7,7 @@ Constructing your framework:
 
 1- Open Eclipse framework;
 
-2- Import it.unitn.iqre.zip (File-> Import -> Existing Projects into Workplace);
+2- Import com.unitn.it.iqtool.zip (File-> Import -> Existing Projects into Workplace);
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual1.PNG)
 
