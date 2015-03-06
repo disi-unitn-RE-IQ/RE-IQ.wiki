@@ -35,7 +35,7 @@ Figure 3
 
 Figure 4
 
-3- Press the (new Design Diagram) and your modeling framework will open, where you can draw the requirements diagrams;
+3- Press the (iqtool) and your modeling framework will open, where you can draw the requirements diagrams;
 
 ![Figure 5](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/manual5.PNG)
 
