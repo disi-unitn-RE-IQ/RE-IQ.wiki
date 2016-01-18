@@ -1,4 +1,4 @@
-How to use the IQ RE  Framework:
+How to use the STS-IQ Tool:
 
 You can draw your requirements diagrams (Figure 1), run Acceleo to transform the model into Datalog formal language (Figure 2 shows part of the template used to transform the model into text (datalog)), and then the required analysis and be performed by the DlvProject (Figure 3 shows part of the resulting analysis).
 
