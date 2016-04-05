@@ -5,7 +5,7 @@ STS-IQ framework adopts and refines our previous works [1,2,3] for analyzing Inf
 
 STS-IQ Framework propose the following:
 
-* A model for analyzing IQ based on seven IQ dimensions, namely: accessibility, accuracy, believability, trustworthiness, completeness, timeliness and consistency (IQ analysis mode [PDF]).
+* A model for analyzing IQ based on seven IQ dimensions, namely: accessibility, accuracy, believability, trustworthiness, completeness, timeliness and consistency (IQ analysis mode [PDF](https://mohamadgharib.files.wordpress.com/2015/10/iq-model.pdf)).
 * STS-IQ modeling language [[PDF](https://mohamadgharib.files.wordpress.com/2015/10/sts-iq-ml.pdf)]. Figure 1 shows the main constructs of the STS-IQ modeling language.
 
 ![STS-IQ Modeling language](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
