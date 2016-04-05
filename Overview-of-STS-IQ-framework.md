@@ -1,5 +1,5 @@
 
-The STS-IQ framework adopts and refines our previous works [1,2,3] with concepts and constructs for modeling and analyzing IQ requirements. A partial goal model of the flash crash scenario represented in STS0-IQ modeling language  is shown in Figure 1, to clarify their main modeling concepts.
+The STS-IQ framework adopts and refines our previous works [1,2,3] with concepts and constructs for modeling and analyzing IQ requirements. A partial goal model of the flash crash scenario represented in STS0-IQ modeling language  is shown in Figure 1.
 
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
@@ -24,45 +24,12 @@ We refine the modeling language of our previous framework (shown in Figure 2) by
 
 
 
-At the other hand, we propose several extensions for capturing IQ requirements, here we focus on top-level IQ requirements that is represented as top-level IQ softgoals, which  are softgoal concerning IQ requirements, and they are used as a starting point for capturing  the stakeholders' needs concerning information they use/ own. For example, in Figure 1 we have two softgoals of stock market _SG1.1: high quality [Trading order]_ and _SG1.2: coordinate CB activities among markets_. 
-
-
-IQ softgoal can be refined into more specific sub softgoals, if the joint satisfaction of these softgoals is considered equivalent to satisfying the refined softgoal. Usually, softgoals refinement into more specific sub softgoals can be done based on some related taxonomy.  Thus, we introduce _And-decomposition_ relation between an IQ softgoal and its sub IQ softgoals instead of _contribution links_ that is usually used for softgoals. Moreover, we rely on the _approximation relation_ through which a softgoal can be satisfied by a Quality Constraint (QC), i.e., a QC can provide clear-cut criteria for the satisfaction of a softgoal. 
-
-Figure 3 shows how top-level softgoal can be refined into sub IQ softgoals (the refinement is based on IQ model). However, not all of the IQ subgoals are used to analyze the top-level IQ softgoal, but they are specialized based on the actual purpose of information use (in Figure 3 only softgoals marked with OK are used to analyze the top-level IQ softgoal). Finally, different leaf IQ softgoals can be approximated into their appropriate Information QC.
-
-
-
-![Figure 3](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/softgoals.png)
-
-Figure 3
-
 Here, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
 
 For example, 
 
-_IQC: any market trades CME securities should coordinate its CB activities with CME_ can be represented as following:
-
-`used_for(NYSE_CB_info, CB):-  read(T, CB, A, NYSE_CB_info)`
-
-`partOf(CME_CB_info, NYSE_CB_info) :- used_for(NYSE_CB_info, CB), relatedToPurpose(CB, CME_CB_info)`
-
-_IQC: information value should be within a min/max value_
-
-`believable(A, I)  :- reader(_, _, A, I), reader(believabilityCheck, P, A, I)`
-
-_IQC: the integrity of the provided information should be preserved against corruption or lost_
-
-`value_complete(A, I)  :-  reader(T,P,A,I), producer(B, I), provideChain(integrity_preserving, T, B, A, I)`
-
-_IQC: information should be accepted only if it was produced by trusted entities_
-
-`trustworthinessOfProduce (A, I):-  reader(_, _, A, I), producer(B, I), provideChain(_, _,B, A, I), trust(trust, A, B, produce, I)`
-
-_IQC: information should be accepted only if it was transfered through trusted entities_
-
-`trustworthinessOfProvidence(A, I) :- reader(_, _, A, I), producer(B, I), provideChain(_,T,B,A,I), trustChain(trust, B, A, provide, I)`
-
+##_IQC: any market trades CME securities should coordinate its CB activities with CME_ can be represented as following:
+## `used_for(NYSE_CB_info, CB):-  read(T, CB, A, NYSE_CB_info)`
 
 ## Implementation prototype 
 
