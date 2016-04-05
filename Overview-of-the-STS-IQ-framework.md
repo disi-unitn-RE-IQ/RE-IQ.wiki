@@ -9,7 +9,7 @@ STS-IQ Framework propose the following:
 * STS-IQ modeling language [[PDF](https://mohamadgharib.files.wordpress.com/2015/10/sts-iq-ml.pdf)]. Figure 1 shows the main constructs of the STS-IQ modeling language.
 
 ![STS-IQ Modeling language](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
-**Figure 1**
+**Fig. 1: A partial goal model concerning the U.S stock market system**
 
 * IQ requirements analysis  by examples [[PDF](https://mohamadgharib.files.wordpress.com/2015/10/iq-analysis.pdf)].
 * Information Quality Policy Specification Language [[PDF](https://mohamadgharib.files.wordpress.com/2015/10/iq-psl.pdf)].
