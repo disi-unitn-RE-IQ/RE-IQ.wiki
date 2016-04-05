@@ -2,15 +2,18 @@
 ## STS-IQ framework:
 STS-IQ framework adopts and refines our previous works [1,2,3] for analyzing Information Quality requirements from the early stages of the system design.
 
+
 STS-IQ Framework propose the following:
 
-A model for analyzing IQ based on seven IQ dimensions, namely: accessibility, accuracy, believability, trustworthiness, completeness, timeliness and consistency (IQ analysis mode [[PDF](https://mohamadgharib.files.wordpress.com/2015/10/iq-model.pdf)]).
-STS-IQ modeling language [PDF]. Figure 1 shows the main constructs of the STS-IQ modeling language.
-IQ requirements analysis  by examples [PDF].
-Information Quality Policy Specification Language [PDF].
+* A model for analyzing IQ based on seven IQ dimensions, namely: accessibility, accuracy, believability, trustworthiness, completeness, timeliness and consistency (IQ analysis mode [PDF]).
+* STS-IQ modeling language [PDF]. Figure 1 shows the main constructs of the STS-IQ modeling language.
 
 ![STS-IQ Modeling language](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
 **Figure 1**
+
+* IQ requirements analysis  by examples [PDF].
+* Information Quality Policy Specification Language [PDF].
+
 
 
 
