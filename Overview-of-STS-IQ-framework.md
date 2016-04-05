@@ -1,5 +1,5 @@
 
-Our framework is based on an extended version of secure Tropos [1] and extends it with the required concepts for modeling and reasoning about IQ requirements. A partial goal model of the flash crash scenario represented in extended secure Tropos to clarify their main modeling concepts is shown in Figure 1 shown.
+The STS-IQ framework adopts and refines our previous works [1,2,3] with concepts and constructs for modeling and analyzing IQ requirements. A partial goal model of the flash crash scenario represented in STS0-IQ modeling language  is shown in Figure 1, to clarify their main modeling concepts.
 
 
 ![Figure 1](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
@@ -72,4 +72,8 @@ The Framework prototype consist of 3 main parts:
 2. model-to-text transformation that supports the translating of the graphical models into Datalog formal specifications depending on [Acceleo](https://projects.eclipse.org/projects/modeling.m2t.acceleo)
 3. automated reasoning support ([DLV system](http://www.dlvsystem.com/dlv/)) takes the Datalog specification that resulted from translating the graphical model along with the reasoning axioms, and then verifies the correctness and completeness of the requirements model against the properties of the design.
 
-[1] Gharib, M. & Giorgini, P. Modeling and Reasoning about Information Quality Requirements Requirements Engineering: Foundation for Software Quality (REFSQ15), To appear, Springer, 2015
+[1] Gharib, M., Giorgini, P.: Modeling and reasoning about information quality requirements. In: Requirements
+Engineering: Foundation for Software Quality, pp. 49–64. Springer (2015)
+[2] Gharib, M., Giorgini, P.: A goal-based approach for automated specification of information quality policies.
+In: Research Challenges in Information Science (RCIS), IEEE Ninth International Conference, to appear. IEEE (2015)
+[3] Gharib, M., Giorgini, P.: Dealing with information quality requirements. In: Enterprise, Business-Process and Information Systems Modeling, pp. 379–394. Springer (2015) 
