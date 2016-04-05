@@ -15,21 +15,8 @@ Figure 1
 
 **Information** is used to represent any informational entities that a goal may (P)roduce, (R)eads, and (S)end entities (_G3.1.1: (P)roduce and (S)end I1_).  An actor may own information, which gives it a full control concerning the usage of information it owns (_stock investor_) (O)wn (_I1_). Actors may depend on one another for information to be provided, where information provision has a time attributes to describe the provision time, and they may trust/ distrust one another for the provided information (_investor_) depend on (_trader_) for (_I2.1_), and trust it for its provision. Finally, actors may delegate goals to one another, and trust/ distrust one another for the achievement of the delegated goals.
 
+We refine the modeling language of our previous framework by proposing 4 types of permissions concerning the 4 types of information usage that our framework supports (e.g., (P)roduce, (R)ead, (M)odify and (S)end). Moreover, we extend the language to model permission delegation among actors, and to model trust/ distrust concerning the delegated permissions. While we rely on _Integrity Preserving (IP) provision_ that preserve the integrity of the provided information against corruption or lost to guarantee the completeness of provided/ transferred information.  Moreover, we extend (_read_) and (_produce_) concepts to accommodate a _believability check _ for read/produced information respectively, i.e., produced/read information is believable from the perspective of its producer/ reader, if the produce/ read operation apply a believability check.
 
-![Figure 2](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/exexTropos.png)
-
-Figure 2 
-
-We refine the modeling language of our previous framework (shown in Figure 2) by proposing 4 types of permissions concerning the 4 types of information usage that our framework supports (e.g., (P)roduce, (R)ead, (M)odify and (S)end). Moreover, we extend the language to model permission delegation among actors, and to model trust/ distrust concerning the delegated permissions. While we rely on _Integrity Preserving (IP) provision_ that preserve the integrity of the provided information against corruption or lost to guarantee the completeness of provided/ transferred information.  Moreover, we extend (_read_) and (_produce_) concepts to accommodate a _believability check _ for read/produced information respectively, i.e., produced/read information is believable from the perspective of its producer/ reader, if the produce/ read operation apply a believability check.
-
-
-
-Here, we show how such information QC can be presented as Datalog logical formals that can be used for clearly deciding whether their related softgoals can be achieved or not.
-
-For example, 
-
-##_IQC: any market trades CME securities should coordinate its CB activities with CME_ can be represented as following:
-## `used_for(NYSE_CB_info, CB):-  read(T, CB, A, NYSE_CB_info)`
 
 ## Implementation prototype 
 
