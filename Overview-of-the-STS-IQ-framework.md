@@ -4,3 +4,13 @@ STS-IQ framework adopts and refines our previous works [1,2,3] for analyzing Inf
 
 ![STS-IQ Modeling language](https://github.com/disi-unitn-RE-IQ/RE-IQ/blob/master/pics/extendedTropos.png)
 **Figure 1**
+
+
+
+
+
+[1] Gharib, M., Giorgini, P.: Modeling and Reasoning about Information Quality Requirements. In Requirements
+Engineering: Foundation for Software Quality (REFSQ) , pp. 49–64. Springer(2015)
+[2] Gharib, M., Giorgini, P.: Dealing with information quality requirements. In Enterprise, Business-Process and Information Systems Modeling, pp. 379–394. Springer (2015)
+[3] Gharib, M., Giorgini, P.: A goal-based approach for automated specification of information quality policies.
+In Research Challenges in Information Science (RCIS), IEEE Ninth International Conference, to appear. IEEE (2015)
